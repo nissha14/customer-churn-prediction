@@ -1,0 +1,48 @@
+Feature,Importance
+cat__Contract_Month-to-month,0.1491490574776949
+num__tenure,0.11336061488971881
+num__TotalCharges,0.0826227280836482
+cat__OnlineSecurity_No,0.07216193487646418
+cat__Contract_Two year,0.06640601524221053
+cat__TechSupport_No,0.054642680031928695
+num__AverageMonthlyValue,0.05002600161983751
+num__MonthlyCharges,0.04874725578506715
+cat__InternetService_Fiber optic,0.04494279437599452
+cat__PaymentMethod_Electronic check,0.03356809599640573
+cat__Contract_One year,0.02291594113025718
+cat__OnlineBackup_No,0.018934562438447423
+cat__InternetService_DSL,0.017845974481627638
+cat__OnlineSecurity_Yes,0.014139587208062559
+num__TotalServices,0.013916308168717676
+cat__TechSupport_Yes,0.013208064391292709
+cat__DeviceProtection_No,0.012665109976262337
+cat__PaperlessBilling_Yes,0.010137141035101424
+cat__InternetService_No,0.010004003652978351
+cat__StreamingTV_No internet service,0.009244111077995542
+cat__DeviceProtection_No internet service,0.008943625150446815
+cat__TechSupport_No internet service,0.008535356872639798
+cat__StreamingMovies_No internet service,0.008525042926783829
+cat__OnlineBackup_No internet service,0.008329208252223944
+cat__PaperlessBilling_No,0.008102564865047318
+cat__OnlineBackup_Yes,0.006306817347857605
+cat__OnlineSecurity_No internet service,0.006248484614938143
+cat__PaymentMethod_Credit card (automatic),0.005935567849755652
+cat__Dependents_Yes,0.005741962050848231
+cat__PaymentMethod_Bank transfer (automatic),0.005368028461914588
+cat__Partner_No,0.005295489303998977
+cat__Partner_Yes,0.005249805142464886
+cat__Dependents_No,0.005196474809802398
+cat__gender_Male,0.004909021279682751
+cat__gender_Female,0.004840920448445448
+cat__StreamingTV_Yes,0.004772563443826952
+cat__StreamingMovies_No,0.004549798448348632
+cat__StreamingMovies_Yes,0.004509301585801738
+cat__MultipleLines_No,0.004367088898483497
+cat__StreamingTV_No,0.004240104637944699
+cat__MultipleLines_Yes,0.00422050676366094
+cat__PaymentMethod_Mailed check,0.004127094195011116
+num__SeniorCitizen,0.004051613996170002
+cat__DeviceProtection_Yes,0.003553130211383024
+cat__PhoneService_No,0.0019524072181575835
+cat__PhoneService_Yes,0.0018289112976182641
+cat__MultipleLines_No phone service,0.0016611279870297438
